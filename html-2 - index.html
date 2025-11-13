@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <title>Good Pizza Great Pizza</title>
+        <link rel="shortcut icon" href="greatpizza.jpeg" type="image/x-icon">
+        <link rel="stylesheet" href="html-2-style.css">
+    </head>
+    <body>
+         <!--HEADER-->
+    <header>
+        <h1>Great Slice Cafetaria</h1>
+        <p><i>Fresh out the oven, faster to your door!</i></p>
+        <nav>
+            <a href="#menu">View Menu</a>
+            <a href="#pesan">Start Order</a>
+            <a href="#kontak">Contact Us</a>
+        </nav>
+        <hr>
+    </header>
+    </body>
+        <!--SECTION PROMO-->
+    <section>
+        <h2>Today's Promotion</h2>
+        <img src="promo1.jpg" alt="Promo Pizza" width="300">
+        <p><mark>10% Discount</mark> on all large pizza!</p>
+        <ul>
+            <li>Soft and Fluffy Crust</li>
+            <li>Affordable Prices</li>
+            <li>Rich in spices and flavor</li>
+        </ul>
+    </section>
+         <!--SECTION MENU-->
+         <section id="menu">
+            <h2>Pizza's Menu</h2>
+            <table border="1">
+            <thead>
+                <tr>
+                <th>Name</th>
+                <th>Size</th>
+                <th>Price</th>
+                </tr>
+            </thead>
+        <tbody>
+            <tr>
+            <td>Vegan</td>
+            <td>Small</td>
+            <td>Rp 25.000</td>
+            </tr>
+            <tr>
+            <td>Classic Meat</td>
+            <td>Medium</td>
+            <td>Rp 40.000</td>
+            </tr>
+             <tr>
+            <td>Vegetarian</td>
+            <td>Large</td>
+            <td>Rp 45.000</td>
+            </tr>
+        </tbody>
+        </table>
+         </section>
+        <!--SECTION FORM-->
+        <section id="order">
+            <h2>Order Form</h2>
+            <form action="#" method="post">
+                <label for="name">Your Name: </label><br>
+                <input type="text" id="name" name="name" placeholder="aubrey" required><br><br>
+                
+                <label for="email">Email: </label><br>
+                <input type="email" id="email" name="email" placeholder="aubrey@gmail.com" required><br><br>
+
+                <label for="size">Pizza's Size:</label><br>
+                <select name="size" id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                </select><br><br>
+                <label>Select Sauce:</label><br>
+                <input type="checkbox" name="sauce" value="tomato">Tomato
+                <input type="checkbox" name="sauce" value="pesto">Pesto
+                <input type="checkbox" name="sauce" value="bbq">BBQ<br><br>
+
+                <label>Select Type:</label><br>
+                <input type="checkbox" name="topping" value="vegan">Vegan
+                <input type="checkbox" name="topping" value="classic meat">Classic Meat
+                <input type="checkbox" name="topping" value="vegetarian">Vegetarian<br><br>
+
+                <label for="note">Add Note:</label><br>
+                <textarea name="note" id="note" rows="4" cols="30" placeholder="ex: no cheese."></textarea><br><br>
+
+                <button type="submit">Order Now</button>
+            </form>
+        </section>
+        <!--SECTION CONTACT-->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Address <b>14 Garden Street, Bandung, West Java, Indonesia</b></p>
+            <p>Phone Number <b>(022) 789-4321</b></p>
+            <p>Email: <a href="mailto:greatslice.cafe@gmail.com">greatslice.cafe@gmail.com</a></p>
+        </section>
+        <!--FOOTER-->
+        <footer>
+            <hr>
+            <p><small>&copy; 2025 Great Slice Cafetaria. All right reserved.</small></p>
+        </footer>  
+</html>
